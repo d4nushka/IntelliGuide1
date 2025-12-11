@@ -1,0 +1,7 @@
+{
+  "name": "IntelliGuide",
+  "description": "Your personal AI tutor helping you master any topic through personalized explanations, notes, and assessments.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
